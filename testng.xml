@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite" >
+    <test verbose="2" parallel="classes" thread-count="3"
+          name="C:/Users/ADMIN/IdeaProjects/PageObjectModel/src/test/java/org/cmpny/Tests/TC001Login.java">
+        <classes>
+            <class name="org.cmpny.Tests.TC001Login"/>
+            <class name="org.cmpny.Tests.TC002Login"/>
+        </classes>
+    </test>
+</suite>
